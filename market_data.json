@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 09:27:24",
+  "generated_at": "2026-12-01 17:00:30",
   "market": {
     "ihsg": {
       "price": "5394",
@@ -17,11 +17,11 @@
       },
       {
         "name": "STI",
-        "change": "-0.07"
+        "change": "-0.13"
       },
       {
         "name": "S&P Fut",
-        "change": "0.47"
+        "change": "0.88"
       }
     ],
     "sectorRotation": [
@@ -226,8 +226,8 @@
     ]
   },
   "extras": {
-    "usdIdr": 18385,
-    "gold": 3683.0,
-    "oil": 84.0
+    "usdIdr": 18300,
+    "gold": 3632.0,
+    "oil": 87.0
   }
 }
