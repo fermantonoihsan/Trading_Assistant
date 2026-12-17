@@ -1,109 +1,109 @@
 {
-  "generated_at": "2026-12-16 12:04:30",
+  "generated_at": "2026-12-17 06:52:59",
   "market": {
     "ihsg": {
-      "price": "5076",
-      "change": "-1.83",
-      "trend": "bearish"
+      "price": "5072",
+      "change": "-0.07",
+      "trend": "sideways"
     },
     "regional": [
       {
         "name": "Nikkei",
-        "change": "-1.11"
+        "change": "2.99"
       },
       {
         "name": "HSI",
-        "change": "-1.68"
+        "change": "-0.23"
       },
       {
         "name": "STI",
-        "change": "-1.39"
+        "change": "-1.04"
       },
       {
         "name": "S&P Fut",
-        "change": "1.41"
+        "change": "1.57"
       }
     ],
     "sectorRotation": [
       {
         "name": "Basic-Ind",
-        "change": "-1.99",
+        "change": "-0.56",
         "stocks": [
           {
             "ticker": "ANTM",
-            "change": "-1.92"
+            "change": "0.0"
           },
           {
             "ticker": "BRMS",
-            "change": "-0.83"
+            "change": "-2.52"
           },
           {
             "ticker": "BRPT",
-            "change": "-3.23"
+            "change": "0.83"
           }
         ]
       },
       {
         "name": "Cyclical",
-        "change": "1.17",
+        "change": "-1.8",
         "stocks": [
           {
             "ticker": "MNCN",
-            "change": "-1.27"
+            "change": "-1.28"
           },
           {
             "ticker": "SCMA",
-            "change": "0.79"
+            "change": "-1.56"
           },
           {
             "ticker": "MINA",
-            "change": "4.0"
+            "change": "-2.56"
           }
         ]
       },
       {
         "name": "Energy",
-        "change": "-1.61",
+        "change": "0.73",
         "stocks": [
           {
             "ticker": "ADRO",
-            "change": "-0.43"
+            "change": "0.43"
           },
           {
             "ticker": "BUMI",
-            "change": "-1.54"
+            "change": "0.78"
           },
           {
             "ticker": "PGAS",
-            "change": "-2.87"
+            "change": "0.98"
           }
         ]
       },
       {
         "name": "Health",
-        "change": "-2.28",
+        "change": "-0.45",
         "stocks": [
           {
             "ticker": "KLBF",
-            "change": "-3.27"
+            "change": "-1.35"
           },
           {
             "ticker": "SIDO",
-            "change": "-2.38"
+            "change": "0.0"
           },
           {
             "ticker": "KAEF",
-            "change": "-1.2"
+            "change": "0.0"
           }
         ]
       },
       {
         "name": "Finance",
-        "change": "-0.43",
+        "change": "-0.55",
         "stocks": [
           {
             "ticker": "BBCA",
-            "change": "0.44"
+            "change": "-0.44"
           },
           {
             "ticker": "BBRI",
@@ -111,35 +111,35 @@
           },
           {
             "ticker": "BMRI",
-            "change": "-1.04"
+            "change": "-0.53"
           }
         ]
       },
       {
         "name": "Industrial",
-        "change": "1.88",
+        "change": "1.6",
         "stocks": [
           {
             "ticker": "ASII",
-            "change": "-0.9"
+            "change": "0.9"
           },
           {
             "ticker": "UNTR",
-            "change": "-0.8"
+            "change": "-0.2"
           },
           {
             "ticker": "IMPC",
-            "change": "7.35"
+            "change": "4.11"
           }
         ]
       },
       {
         "name": "Infrastruktur",
-        "change": "-0.81",
+        "change": "-0.62",
         "stocks": [
           {
             "ticker": "TLKM",
-            "change": "-1.83"
+            "change": "-1.87"
           },
           {
             "ticker": "ADHI",
@@ -147,17 +147,17 @@
           },
           {
             "ticker": "CDIA",
-            "change": "-0.6"
+            "change": "0.0"
           }
         ]
       },
       {
         "name": "Transport",
-        "change": "0.11",
+        "change": "-0.77",
         "stocks": [
           {
             "ticker": "PJHB",
-            "change": "0.99"
+            "change": "-0.98"
           },
           {
             "ticker": "GIAA",
@@ -165,69 +165,69 @@
           },
           {
             "ticker": "SMDR",
-            "change": "-0.66"
+            "change": "-1.33"
           }
         ]
       },
       {
         "name": "Technology",
-        "change": "0.58",
+        "change": "1.03",
         "stocks": [
           {
             "ticker": "GOTO",
-            "change": "0.0"
+            "change": "4.35"
           },
           {
             "ticker": "WIFI",
-            "change": "0.0"
+            "change": "-2.11"
           },
           {
             "ticker": "EMTK",
-            "change": "1.74"
+            "change": "0.85"
           }
         ]
       },
       {
         "name": "Non-Cyclical",
-        "change": "-2.22",
+        "change": "-0.02",
         "stocks": [
           {
             "ticker": "UNVR",
-            "change": "0.0"
+            "change": "1.37"
           },
           {
             "ticker": "INDF",
-            "change": "-2.38"
+            "change": "-1.05"
           },
           {
             "ticker": "ICBP",
-            "change": "-4.29"
+            "change": "-0.37"
           }
         ]
       },
       {
         "name": "Property",
-        "change": "-0.48",
+        "change": "-0.73",
         "stocks": [
           {
             "ticker": "CTRA",
-            "change": "0.91"
+            "change": "-1.8"
           },
           {
             "ticker": "PWON",
-            "change": "-1.31"
+            "change": "0.66"
           },
           {
             "ticker": "BSDE",
-            "change": "-1.03"
+            "change": "-1.04"
           }
         ]
       }
     ]
   },
   "extras": {
-    "usdIdr": 18390,
-    "gold": 3677.0,
-    "oil": 77.0
+    "usdIdr": 18442,
+    "gold": 3700.0,
+    "oil": 80.0
   }
 }
