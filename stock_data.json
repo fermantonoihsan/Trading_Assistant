@@ -1,130 +1,130 @@
 {
-  "generated_at": "2026-12-17 06:53:07",
+  "generated_at": "2026-12-18 06:14:34",
   "candidates": [
     {
       "code": "BBCA",
       "name": "PT Bank Central Asia Tbk",
-      "price": "5675",
-      "changePct": -0.44,
-      "volume": 61852900,
+      "price": "5850",
+      "changePct": 4.46,
+      "volume": 64136700,
       "volMultiplier": 0.29,
       "setup": "",
-      "trend": "downtrend",
-      "prevClose": 5700.0,
-      "araPrice": 6850,
-      "arbPrice": 5300,
+      "trend": "uptrend",
+      "prevClose": 5600.0,
+      "araPrice": 6700,
+      "arbPrice": 5200,
       "forecast": {
-        "label": "Sideways",
-        "color": "#94a3b8",
-        "bg": "#0f172a",
-        "icon": "➡️"
+        "label": "Bullish",
+        "color": "#22c55e",
+        "bg": "#052e16",
+        "icon": "📈"
       },
       "consensusScore": 96.2,
       "keystats": {
         "sector": "Financial Services",
-        "marketCap": 697126946340864,
+        "marketCap": 718624264290304,
         "roe": 0.21199,
         "der": null,
         "netMargin": 0.53305,
-        "divYield": 6.33
+        "divYield": 6.45
       }
     },
     {
       "code": "BBRI",
       "name": "PT Bank Rakyat Indonesia (Persero) Tbk",
-      "price": "2870",
-      "changePct": -0.35,
-      "volume": 103206200,
-      "volMultiplier": 0.41,
+      "price": "2940",
+      "changePct": 2.8,
+      "volume": 122552300,
+      "volMultiplier": 0.48,
       "setup": "",
-      "trend": "downtrend",
-      "prevClose": 2880.0,
-      "araPrice": 3600,
-      "arbPrice": 2675,
+      "trend": "uptrend",
+      "prevClose": 2860.0,
+      "araPrice": 3575,
+      "arbPrice": 2650,
       "forecast": {
-        "label": "Sideways",
-        "color": "#94a3b8",
-        "bg": "#0f172a",
-        "icon": "➡️"
+        "label": "Bullish",
+        "color": "#22c55e",
+        "bg": "#052e16",
+        "icon": "📈"
       },
       "consensusScore": 79.2,
       "keystats": {
         "sector": "Financial Services",
-        "marketCap": 430927993896960,
+        "marketCap": 442981953830912,
         "roe": 0.18742001,
         "der": null,
         "netMargin": 0.42765,
-        "divYield": 14.51
+        "divYield": 14.62
       }
     },
     {
       "code": "BMRI",
       "name": "PT Bank Mandiri (Persero) Tbk",
-      "price": "3770",
-      "changePct": -0.79,
-      "volume": 36139900,
-      "volMultiplier": 0.22,
+      "price": "3880",
+      "changePct": 3.19,
+      "volume": 88247500,
+      "volMultiplier": 0.54,
       "setup": "",
-      "trend": "downtrend",
-      "prevClose": 3800.0,
-      "araPrice": 4750,
-      "arbPrice": 3525,
+      "trend": "uptrend",
+      "prevClose": 3760.0,
+      "araPrice": 4700,
+      "arbPrice": 3500,
       "forecast": {
-        "label": "Sideways",
-        "color": "#94a3b8",
-        "bg": "#0f172a",
-        "icon": "➡️"
+        "label": "Bullish",
+        "color": "#22c55e",
+        "bg": "#052e16",
+        "icon": "📈"
       },
       "consensusScore": 78.0,
       "keystats": {
         "sector": "Financial Services",
-        "marketCap": 351866672119808,
+        "marketCap": 362133321678848,
         "roe": 0.21757999,
         "der": null,
         "netMargin": 0.45836,
-        "divYield": 14.29
+        "divYield": 14.44
       }
     },
     {
       "code": "TLKM",
       "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
-      "price": "2100",
-      "changePct": -1.87,
-      "volume": 79662700,
-      "volMultiplier": 0.37,
+      "price": "2170",
+      "changePct": 2.84,
+      "volume": 41045800,
+      "volMultiplier": 0.19,
       "setup": "",
-      "trend": "downtrend",
-      "prevClose": 2140.0,
-      "araPrice": 2675,
-      "arbPrice": 1990,
+      "trend": "uptrend",
+      "prevClose": 2110.0,
+      "araPrice": 2650,
+      "arbPrice": 1960,
       "forecast": {
-        "label": "Sideways",
-        "color": "#94a3b8",
-        "bg": "#0f172a",
-        "icon": "➡️"
+        "label": "Bullish",
+        "color": "#22c55e",
+        "bg": "#052e16",
+        "icon": "📈"
       },
       "consensusScore": 91.7,
       "keystats": {
         "sector": "Communication Services",
-        "marketCap": 206782458757120,
+        "marketCap": 213675210178560,
         "roe": 0.16298,
         "der": 56.278,
         "netMargin": 0.114379995,
-        "divYield": 10.43
+        "divYield": 10.58
       }
     },
     {
       "code": "ASII",
       "name": "PT Astra International Tbk",
-      "price": "5575",
-      "changePct": 0.9,
-      "volume": 13221800,
-      "volMultiplier": 0.27,
+      "price": "5650",
+      "changePct": 1.35,
+      "volume": 16014800,
+      "volMultiplier": 0.32,
       "setup": "",
       "trend": "uptrend",
-      "prevClose": 5525.0,
-      "araPrice": 6650,
-      "arbPrice": 5150,
+      "prevClose": 5575.0,
+      "araPrice": 6700,
+      "arbPrice": 5200,
       "forecast": {
         "label": "Sideways",
         "color": "#94a3b8",
@@ -134,25 +134,25 @@
       "consensusScore": 91.3,
       "keystats": {
         "sector": "Industrials",
-        "marketCap": 221258360815616,
+        "marketCap": 224234924146688,
         "roe": 0.11630999,
         "der": 39.482,
         "netMargin": 0.09238,
-        "divYield": 7.06
+        "divYield": 7.0
       }
     },
     {
       "code": "ADRO",
       "name": "PT Alamtri Resources Indonesia Tbk",
-      "price": "2320",
-      "changePct": 0.0,
-      "volume": 12848900,
-      "volMultiplier": 0.34,
+      "price": "2370",
+      "changePct": 1.28,
+      "volume": 16629200,
+      "volMultiplier": 0.44,
       "setup": "",
-      "trend": "sideways",
-      "prevClose": 2320.0,
-      "araPrice": 2900,
-      "arbPrice": 2150,
+      "trend": "uptrend",
+      "prevClose": 2340.0,
+      "araPrice": 2925,
+      "arbPrice": 2175,
       "forecast": {
         "label": "Sideways",
         "color": "#94a3b8",
@@ -162,25 +162,25 @@
       "consensusScore": 87.5,
       "keystats": {
         "sector": "Energy",
-        "marketCap": 66817145962496,
+        "marketCap": 68257167966208,
         "roe": 0.14187999,
         "der": 32.56,
         "netMargin": 0.27305,
-        "divYield": 10.19
+        "divYield": 14.61
       }
     },
     {
       "code": "ANTM",
       "name": "PT Antam (Persero) Tbk",
-      "price": "2550",
-      "changePct": 0.0,
-      "volume": 12255000,
-      "volMultiplier": 0.16,
+      "price": "2560",
+      "changePct": 1.19,
+      "volume": 16124400,
+      "volMultiplier": 0.21,
       "setup": "",
-      "trend": "sideways",
-      "prevClose": 2550.0,
-      "araPrice": 3200,
-      "arbPrice": 2375,
+      "trend": "uptrend",
+      "prevClose": 2530.0,
+      "araPrice": 3150,
+      "arbPrice": 2350,
       "forecast": {
         "label": "Sideways",
         "color": "#94a3b8",
@@ -190,17 +190,17 @@
       "consensusScore": 100.0,
       "keystats": {
         "sector": "Basic Materials",
-        "marketCap": 61278450089984,
+        "marketCap": 61518758543360,
         "roe": 0.28695,
         "der": 15.979,
         "netMargin": 0.099630006,
-        "divYield": 8.23
+        "divYield": 8.3
       }
     }
   ],
   "valuation": {
     "selectedStock": "BBCA",
-    "currentPrice": "5675",
+    "currentPrice": "5850",
     "eps": "483.0",
     "bvps": "2307.19",
     "peBand": {
@@ -214,7 +214,7 @@
       "min": "2.08",
       "sd_minus1": "2.44",
       "median": "2.73",
-      "sd_plus1": "3.12",
+      "sd_plus1": "3.11",
       "max": "3.49"
     }
   },
@@ -245,7 +245,7 @@
   "fundamentals_all": {
     "BBCA": {
       "selectedStock": "BBCA",
-      "currentPrice": "5675",
+      "currentPrice": "5850",
       "eps": "483.0",
       "bvps": "2307.19",
       "peBand": {
@@ -259,20 +259,20 @@
         "min": "2.08",
         "sd_minus1": "2.44",
         "median": "2.73",
-        "sd_plus1": "3.12",
+        "sd_plus1": "3.11",
         "max": "3.49"
       }
     },
     "BBRI": {
       "selectedStock": "BBRI",
-      "currentPrice": "2870",
+      "currentPrice": "2940",
       "eps": "422.0",
       "bvps": "2248.96",
       "peBand": {
         "min": "6.0",
         "sd_minus1": "6.9",
         "median": "7.4",
-        "sd_plus1": "8.2",
+        "sd_plus1": "8.1",
         "max": "8.8"
       },
       "pbvBand": {
@@ -285,8 +285,8 @@
     },
     "BMRI": {
       "selectedStock": "BMRI",
-      "currentPrice": "3770",
-      "eps": "679.95",
+      "currentPrice": "3880",
+      "eps": "679.88",
       "bvps": "3150.44",
       "peBand": {
         "min": "4.9",
@@ -305,27 +305,27 @@
     },
     "TLKM": {
       "selectedStock": "TLKM",
-      "currentPrice": "2100",
+      "currentPrice": "2170",
       "eps": "163.16",
       "bvps": "1241.99",
       "peBand": {
         "min": "10.8",
         "sd_minus1": "14.0",
-        "median": "16.4",
+        "median": "16.3",
         "sd_plus1": "19.3",
         "max": "22.3"
       },
       "pbvBand": {
         "min": "1.43",
         "sd_minus1": "1.84",
-        "median": "2.15",
-        "sd_plus1": "2.54",
+        "median": "2.14",
+        "sd_plus1": "2.53",
         "max": "2.93"
       }
     },
     "ASII": {
       "selectedStock": "ASII",
-      "currentPrice": "5575",
+      "currentPrice": "5650",
       "eps": "746.0",
       "bvps": "5999.43",
       "peBand": {
@@ -345,27 +345,27 @@
     },
     "ADRO": {
       "selectedStock": "ADRO",
-      "currentPrice": "2320",
+      "currentPrice": "2370",
       "eps": "396.38",
       "bvps": "0.17",
       "peBand": {
-        "min": "4.0",
-        "sd_minus1": "5.0",
-        "median": "5.9",
-        "sd_plus1": "6.5",
-        "max": "7.2"
+        "min": "3.6",
+        "sd_minus1": "4.6",
+        "median": "5.4",
+        "sd_plus1": "6.0",
+        "max": "6.5"
       },
       "pbvBand": {
-        "min": "8968.94",
-        "sd_minus1": "11365.34",
-        "median": "13371.43",
-        "sd_plus1": "14783.25",
-        "max": "16228.57"
+        "min": "8194.91",
+        "sd_minus1": "10422.48",
+        "median": "12288.59",
+        "sd_plus1": "13565.41",
+        "max": "14828.03"
       }
     },
     "ANTM": {
       "selectedStock": "ANTM",
-      "currentPrice": "2550",
+      "currentPrice": "2560",
       "eps": "370.4",
       "bvps": "1650.5",
       "peBand": {
@@ -513,9 +513,9 @@
         "sell": "1"
       },
       "targetPrice": {
-        "low": "1531",
-        "mean": "3308",
-        "high": "4352"
+        "low": "1528",
+        "mean": "3303",
+        "high": "4346"
       },
       "epsEstimate": {
         "current": "0.03",
