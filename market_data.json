@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 07:01:32",
+  "generated_at": "2026-12-25 07:23:56",
   "market": {
     "ihsg": {
       "price": "5189",
@@ -9,7 +9,7 @@
     "regional": [
       {
         "name": "Nikkei",
-        "change": "0.7"
+        "change": "-0.61"
       },
       {
         "name": "HSI",
@@ -21,7 +21,7 @@
       },
       {
         "name": "S&P Fut",
-        "change": "0.15"
+        "change": "0.71"
       }
     ],
     "sectorRotation": [
@@ -227,7 +227,7 @@
   },
   "extras": {
     "usdIdr": 18425,
-    "gold": 3672.0,
+    "gold": 3647.0,
     "oil": 81.0
   }
 }

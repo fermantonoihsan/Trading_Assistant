@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 07:01:47",
+  "generated_at": "2026-12-25 07:24:10",
   "candidates": [
     {
       "code": "BBCA",
@@ -7,7 +7,7 @@
       "price": "5950",
       "changePct": -0.42,
       "volume": 97035900,
-      "volMultiplier": 0.45,
+      "volMultiplier": 0.44,
       "setup": "",
       "trend": "downtrend",
       "prevClose": 5975.0,
@@ -119,7 +119,7 @@
       "price": "5650",
       "changePct": 0.89,
       "volume": 35389600,
-      "volMultiplier": 0.72,
+      "volMultiplier": 0.71,
       "setup": "",
       "trend": "uptrend",
       "prevClose": 5600.0,
@@ -213,7 +213,7 @@
     "pbvBand": {
       "min": "2.08",
       "sd_minus1": "2.44",
-      "median": "2.72",
+      "median": "2.71",
       "sd_plus1": "3.09",
       "max": "3.46"
     }
@@ -258,7 +258,7 @@
       "pbvBand": {
         "min": "2.08",
         "sd_minus1": "2.44",
-        "median": "2.72",
+        "median": "2.71",
         "sd_plus1": "3.09",
         "max": "3.46"
       }
@@ -350,16 +350,16 @@
       "bvps": "0.17",
       "peBand": {
         "min": "3.6",
-        "sd_minus1": "4.6",
+        "sd_minus1": "4.7",
         "median": "5.5",
         "sd_plus1": "6.0",
         "max": "6.5"
       },
       "pbvBand": {
         "min": "8194.91",
-        "sd_minus1": "10530.59",
-        "median": "12356.22",
-        "sd_plus1": "13590.88",
+        "sd_minus1": "10552.94",
+        "median": "12374.09",
+        "sd_plus1": "13593.03",
         "max": "14828.03"
       }
     },
