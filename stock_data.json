@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-28 07:43:30",
+  "generated_at": "2026-12-29 07:53:46",
   "candidates": [
     {
       "code": "BBCA",
-      "name": "PT Bank Central Asia Tbk",
-      "price": "5975",
-      "changePct": 0.42,
-      "volume": 55900900,
-      "volMultiplier": 0.25,
+      "name": "BBCA",
+      "price": "6000",
+      "changePct": 0.0,
+      "volume": null,
+      "volMultiplier": 0.42,
       "setup": "",
-      "trend": "uptrend",
-      "prevClose": 5950.0,
-      "araPrice": 7150,
-      "arbPrice": 5550,
+      "trend": "sideways",
+      "prevClose": 6000.0,
+      "araPrice": 7200,
+      "arbPrice": 5600,
       "forecast": {
         "label": "Sideways",
         "color": "#94a3b8",
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 96.2,
+      "consensusScore": 50.0,
       "keystats": {
-        "sector": "Financial Services",
-        "marketCap": 733979443462144,
-        "roe": 0.21199,
+        "sector": null,
+        "marketCap": null,
+        "roe": null,
         "der": null,
-        "netMargin": 0.53305,
-        "divYield": 6.07
+        "netMargin": null,
+        "divYield": null
       }
     },
     {
       "code": "BBRI",
-      "name": "PT Bank Rakyat Indonesia (Persero) Tbk",
-      "price": "3000",
-      "changePct": 0.33,
-      "volume": 113457900,
-      "volMultiplier": 0.44,
+      "name": "BBRI",
+      "price": "3040",
+      "changePct": 2.01,
+      "volume": null,
+      "volMultiplier": 0.6,
       "setup": "",
       "trend": "uptrend",
-      "prevClose": 2990.0,
-      "araPrice": 3750,
+      "prevClose": 2980.0,
+      "araPrice": 3725,
       "arbPrice": 2775,
       "forecast": {
         "label": "Sideways",
@@ -47,340 +47,340 @@
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 79.2,
+      "consensusScore": 50.0,
       "keystats": {
-        "sector": "Financial Services",
-        "marketCap": 452022390226944,
-        "roe": 0.18742001,
+        "sector": null,
+        "marketCap": null,
+        "roe": null,
         "der": null,
-        "netMargin": 0.42765,
-        "divYield": 11.57
+        "netMargin": null,
+        "divYield": null
       }
     },
     {
       "code": "BMRI",
-      "name": "PT Bank Mandiri (Persero) Tbk",
-      "price": "3970",
-      "changePct": 0.51,
-      "volume": 39983500,
-      "volMultiplier": 0.24,
+      "name": "BMRI",
+      "price": "3990",
+      "changePct": 0.5,
+      "volume": null,
+      "volMultiplier": 0.62,
       "setup": "",
       "trend": "uptrend",
-      "prevClose": 3950.0,
+      "prevClose": 3970.0,
       "araPrice": 4950,
-      "arbPrice": 3675,
+      "arbPrice": 3700,
       "forecast": {
         "label": "Sideways",
         "color": "#94a3b8",
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 78.0,
+      "consensusScore": 50.0,
       "keystats": {
-        "sector": "Financial Services",
-        "marketCap": 370533338185728,
-        "roe": 0.21757999,
+        "sector": null,
+        "marketCap": null,
+        "roe": null,
         "der": null,
-        "netMargin": 0.45836,
-        "divYield": 13.75
+        "netMargin": null,
+        "divYield": null
       }
     },
     {
       "code": "TLKM",
-      "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+      "name": "TLKM",
       "price": "2180",
-      "changePct": 0.0,
-      "volume": 27874500,
-      "volMultiplier": 0.13,
+      "changePct": 1.87,
+      "volume": null,
+      "volMultiplier": 0.37,
       "setup": "",
-      "trend": "sideways",
-      "prevClose": 2180.0,
-      "araPrice": 2725,
-      "arbPrice": 2025,
+      "trend": "uptrend",
+      "prevClose": 2140.0,
+      "araPrice": 2675,
+      "arbPrice": 1990,
       "forecast": {
         "label": "Sideways",
         "color": "#94a3b8",
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 91.7,
+      "consensusScore": 50.0,
       "keystats": {
-        "sector": "Communication Services",
-        "marketCap": 214659898540032,
-        "roe": 0.16298,
-        "der": 56.278,
-        "netMargin": 0.114379995,
-        "divYield": 10.24
+        "sector": null,
+        "marketCap": null,
+        "roe": null,
+        "der": null,
+        "netMargin": null,
+        "divYield": null
       }
     },
     {
       "code": "ASII",
-      "name": "PT Astra International Tbk",
-      "price": "5650",
-      "changePct": 0.0,
-      "volume": 8563300,
-      "volMultiplier": 0.17,
+      "name": "ASII",
+      "price": "5500",
+      "changePct": -3.08,
+      "volume": null,
+      "volMultiplier": 0.69,
       "setup": "",
-      "trend": "sideways",
-      "prevClose": 5650.0,
+      "trend": "downtrend",
+      "prevClose": 5675.0,
       "araPrice": 6800,
-      "arbPrice": 5250,
+      "arbPrice": 5300,
       "forecast": {
         "label": "Sideways",
         "color": "#94a3b8",
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 91.3,
+      "consensusScore": 50.0,
       "keystats": {
-        "sector": "Industrials",
-        "marketCap": 224234924146688,
-        "roe": 0.11630999,
-        "der": 39.482,
-        "netMargin": 0.09238,
-        "divYield": 6.9
+        "sector": null,
+        "marketCap": null,
+        "roe": null,
+        "der": null,
+        "netMargin": null,
+        "divYield": null
       }
     },
     {
       "code": "ADRO",
-      "name": "PT Alamtri Resources Indonesia Tbk",
-      "price": "2400",
-      "changePct": 1.27,
-      "volume": 13097400,
-      "volMultiplier": 0.35,
+      "name": "ADRO",
+      "price": "2240",
+      "changePct": -5.88,
+      "volume": null,
+      "volMultiplier": 2.78,
       "setup": "",
-      "trend": "uptrend",
-      "prevClose": 2370.0,
-      "araPrice": 2950,
-      "arbPrice": 2200,
+      "trend": "downtrend",
+      "prevClose": 2380.0,
+      "araPrice": 2975,
+      "arbPrice": 2225,
       "forecast": {
-        "label": "Sideways",
-        "color": "#94a3b8",
-        "bg": "#0f172a",
-        "icon": "➡️"
+        "label": "ARB Risk",
+        "color": "#ef4444",
+        "bg": "#450a0a",
+        "icon": "🔻"
       },
-      "consensusScore": 87.5,
+      "consensusScore": 50.0,
       "keystats": {
-        "sector": "Energy",
-        "marketCap": 69121186201600,
-        "roe": 0.14187999,
-        "der": 32.56,
-        "netMargin": 0.27305,
-        "divYield": 14.42
+        "sector": null,
+        "marketCap": null,
+        "roe": null,
+        "der": null,
+        "netMargin": null,
+        "divYield": null
       }
     },
     {
       "code": "ANTM",
-      "name": "PT Antam (Persero) Tbk",
-      "price": "2550",
-      "changePct": 0.79,
-      "volume": 10713000,
-      "volMultiplier": 0.15,
+      "name": "ANTM",
+      "price": "2470",
+      "changePct": -3.14,
+      "volume": null,
+      "volMultiplier": 1.52,
       "setup": "",
-      "trend": "uptrend",
-      "prevClose": 2530.0,
-      "araPrice": 3150,
-      "arbPrice": 2350,
+      "trend": "downtrend",
+      "prevClose": 2550.0,
+      "araPrice": 3200,
+      "arbPrice": 2375,
       "forecast": {
-        "label": "Sideways",
-        "color": "#94a3b8",
-        "bg": "#0f172a",
-        "icon": "➡️"
+        "label": "Bearish",
+        "color": "#ef4444",
+        "bg": "#450a0a",
+        "icon": "📉"
       },
-      "consensusScore": 100.0,
+      "consensusScore": 50.0,
       "keystats": {
-        "sector": "Basic Materials",
-        "marketCap": 61278450089984,
-        "roe": 0.28695,
-        "der": 15.979,
-        "netMargin": 0.099630006,
-        "divYield": 8.3
+        "sector": null,
+        "marketCap": null,
+        "roe": null,
+        "der": null,
+        "netMargin": null,
+        "divYield": null
       }
     }
   ],
   "valuation": {
     "selectedStock": "BBCA",
-    "currentPrice": "5975",
-    "eps": "483.0",
-    "bvps": "2307.19",
+    "currentPrice": "6000",
+    "eps": "",
+    "bvps": "",
     "peBand": {
-      "min": "9.9",
-      "sd_minus1": "11.6",
-      "median": "13.0",
-      "sd_plus1": "14.7",
-      "max": "16.5"
+      "min": "",
+      "sd_minus1": "",
+      "median": "",
+      "sd_plus1": "",
+      "max": ""
     },
     "pbvBand": {
-      "min": "2.08",
-      "sd_minus1": "2.43",
-      "median": "2.71",
-      "sd_plus1": "3.08",
-      "max": "3.46"
+      "min": "",
+      "sd_minus1": "",
+      "median": "",
+      "sd_plus1": "",
+      "max": ""
     }
   },
   "consensus": {
     "selectedStock": "BBCA",
     "analysts": {
-      "buy": "24",
-      "hold": "2",
+      "buy": "",
+      "hold": "",
       "sell": ""
     },
     "targetPrice": {
-      "low": "4800",
-      "mean": "7140",
-      "high": "10100"
+      "low": "",
+      "mean": "",
+      "high": ""
     },
     "epsEstimate": {
-      "current": "490.34",
-      "next": "530.83",
-      "growth": "8.3"
+      "current": "",
+      "next": "",
+      "growth": ""
     },
     "revenueEstimate": {
-      "current": "117.2",
-      "next": "127.1",
-      "growth": "8.5"
+      "current": "",
+      "next": "",
+      "growth": ""
     },
-    "nextEarningsDate": "2027-01-26"
+    "nextEarningsDate": ""
   },
   "fundamentals_all": {
     "BBCA": {
       "selectedStock": "BBCA",
-      "currentPrice": "5975",
-      "eps": "483.0",
-      "bvps": "2307.19",
+      "currentPrice": "6000",
+      "eps": "",
+      "bvps": "",
       "peBand": {
-        "min": "9.9",
-        "sd_minus1": "11.6",
-        "median": "13.0",
-        "sd_plus1": "14.7",
-        "max": "16.5"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       },
       "pbvBand": {
-        "min": "2.08",
-        "sd_minus1": "2.43",
-        "median": "2.71",
-        "sd_plus1": "3.08",
-        "max": "3.46"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       }
     },
     "BBRI": {
       "selectedStock": "BBRI",
-      "currentPrice": "3000",
-      "eps": "422.0",
-      "bvps": "2248.96",
+      "currentPrice": "3040",
+      "eps": "",
+      "bvps": "",
       "peBand": {
-        "min": "6.0",
-        "sd_minus1": "6.9",
-        "median": "7.4",
-        "sd_plus1": "8.1",
-        "max": "8.8"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       },
       "pbvBand": {
-        "min": "1.13",
-        "sd_minus1": "1.29",
-        "median": "1.39",
-        "sd_plus1": "1.52",
-        "max": "1.66"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       }
     },
     "BMRI": {
       "selectedStock": "BMRI",
-      "currentPrice": "3970",
-      "eps": "687.11",
-      "bvps": "3150.44",
+      "currentPrice": "3990",
+      "eps": "",
+      "bvps": "",
       "peBand": {
-        "min": "4.9",
-        "sd_minus1": "5.7",
-        "median": "6.1",
-        "sd_plus1": "6.5",
-        "max": "7.1"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       },
       "pbvBand": {
-        "min": "1.07",
-        "sd_minus1": "1.24",
-        "median": "1.32",
-        "sd_plus1": "1.41",
-        "max": "1.54"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       }
     },
     "TLKM": {
       "selectedStock": "TLKM",
       "currentPrice": "2180",
-      "eps": "163.16",
-      "bvps": "1241.99",
+      "eps": "",
+      "bvps": "",
       "peBand": {
-        "min": "10.8",
-        "sd_minus1": "13.9",
-        "median": "16.3",
-        "sd_plus1": "19.1",
-        "max": "22.3"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       },
       "pbvBand": {
-        "min": "1.43",
-        "sd_minus1": "1.82",
-        "median": "2.14",
-        "sd_plus1": "2.51",
-        "max": "2.93"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       }
     },
     "ASII": {
       "selectedStock": "ASII",
-      "currentPrice": "5650",
-      "eps": "746.0",
-      "bvps": "5999.43",
+      "currentPrice": "5500",
+      "eps": "",
+      "bvps": "",
       "peBand": {
-        "min": "5.5",
-        "sd_minus1": "6.4",
-        "median": "7.4",
-        "sd_plus1": "8.1",
-        "max": "9.3"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       },
       "pbvBand": {
-        "min": "0.69",
-        "sd_minus1": "0.79",
-        "median": "0.92",
-        "sd_plus1": "1.01",
-        "max": "1.15"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       }
     },
     "ADRO": {
       "selectedStock": "ADRO",
-      "currentPrice": "2400",
-      "eps": "396.38",
-      "bvps": "0.17",
+      "currentPrice": "2240",
+      "eps": "",
+      "bvps": "",
       "peBand": {
-        "min": "3.6",
-        "sd_minus1": "4.7",
-        "median": "5.5",
-        "sd_plus1": "6.0",
-        "max": "6.5"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       },
       "pbvBand": {
-        "min": "8194.91",
-        "sd_minus1": "10608.1",
-        "median": "12412.97",
-        "sd_plus1": "13602.04",
-        "max": "14828.03"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       }
     },
     "ANTM": {
       "selectedStock": "ANTM",
-      "currentPrice": "2550",
-      "eps": "370.4",
-      "bvps": "1650.5",
+      "currentPrice": "2470",
+      "eps": "",
+      "bvps": "",
       "peBand": {
-        "min": "6.4",
-        "sd_minus1": "7.3",
-        "median": "8.3",
-        "sd_plus1": "9.6",
-        "max": "12.0"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       },
       "pbvBand": {
-        "min": "1.43",
-        "sd_minus1": "1.63",
-        "median": "1.86",
-        "sd_plus1": "2.16",
-        "max": "2.69"
+        "min": "",
+        "sd_minus1": "",
+        "median": "",
+        "sd_plus1": "",
+        "max": ""
       }
     }
   },
@@ -388,170 +388,170 @@
     "BBCA": {
       "selectedStock": "BBCA",
       "analysts": {
-        "buy": "24",
-        "hold": "2",
+        "buy": "",
+        "hold": "",
         "sell": ""
       },
       "targetPrice": {
-        "low": "4800",
-        "mean": "7140",
-        "high": "10100"
+        "low": "",
+        "mean": "",
+        "high": ""
       },
       "epsEstimate": {
-        "current": "490.34",
-        "next": "530.83",
-        "growth": "8.3"
-      },
-      "revenueEstimate": {
-        "current": "117.2",
-        "next": "127.1",
-        "growth": "8.5"
-      },
-      "nextEarningsDate": "2027-01-26"
-    },
-    "BBRI": {
-      "selectedStock": "BBRI",
-      "analysts": {
-        "buy": "15",
-        "hold": "8",
-        "sell": "1"
-      },
-      "targetPrice": {
-        "low": "2250",
-        "mean": "3382",
-        "high": "4500"
-      },
-      "epsEstimate": {
-        "current": "396.73",
-        "next": "420.66",
-        "growth": "6.0"
-      },
-      "revenueEstimate": {
-        "current": "213.4",
-        "next": "231.1",
-        "growth": "8.3"
-      },
-      "nextEarningsDate": "2027-02-25"
-    },
-    "BMRI": {
-      "selectedStock": "BMRI",
-      "analysts": {
-        "buy": "17",
-        "hold": "5",
-        "sell": "3"
-      },
-      "targetPrice": {
-        "low": "3240",
-        "mean": "4681",
-        "high": "6400"
-      },
-      "epsEstimate": {
-        "current": "626.21",
-        "next": "657.31",
-        "growth": "5.0"
-      },
-      "revenueEstimate": {
-        "current": "152.3",
-        "next": "161.8",
-        "growth": "6.2"
-      },
-      "nextEarningsDate": "2027-02-04"
-    },
-    "TLKM": {
-      "selectedStock": "TLKM",
-      "analysts": {
-        "buy": "21",
-        "hold": "2",
-        "sell": "1"
-      },
-      "targetPrice": {
-        "low": "2080",
-        "mean": "2931",
-        "high": "3650"
-      },
-      "epsEstimate": {
-        "current": "202.41",
-        "next": "218.41",
-        "growth": "7.9"
-      },
-      "revenueEstimate": {
-        "current": "150.4",
-        "next": "154.5",
-        "growth": "2.8"
-      },
-      "nextEarningsDate": "2027-01-28"
-    },
-    "ASII": {
-      "selectedStock": "ASII",
-      "analysts": {
-        "buy": "20",
-        "hold": "2",
-        "sell": "1"
-      },
-      "targetPrice": {
-        "low": "5500",
-        "mean": "6701",
-        "high": "7500"
-      },
-      "epsEstimate": {
-        "current": "738.95",
-        "next": "803.69",
-        "growth": "8.8"
-      },
-      "revenueEstimate": {
-        "current": "317.9",
-        "next": "331.8",
-        "growth": "4.4"
-      },
-      "nextEarningsDate": "2027-02-25"
-    },
-    "ADRO": {
-      "selectedStock": "ADRO",
-      "analysts": {
-        "buy": "10",
-        "hold": "1",
-        "sell": "1"
-      },
-      "targetPrice": {
-        "low": "1532",
-        "mean": "3310",
-        "high": "4356"
-      },
-      "epsEstimate": {
-        "current": "0.03",
-        "next": "0.03",
-        "growth": "2.1"
+        "current": "",
+        "next": "",
+        "growth": ""
       },
       "revenueEstimate": {
         "current": "",
         "next": "",
         "growth": ""
       },
-      "nextEarningsDate": "2027-03-03"
+      "nextEarningsDate": ""
     },
-    "ANTM": {
-      "selectedStock": "ANTM",
+    "BBRI": {
+      "selectedStock": "BBRI",
       "analysts": {
-        "buy": "18",
+        "buy": "",
         "hold": "",
         "sell": ""
       },
       "targetPrice": {
-        "low": "3000",
-        "mean": "4284",
-        "high": "5550"
+        "low": "",
+        "mean": "",
+        "high": ""
       },
       "epsEstimate": {
-        "current": "458.98",
-        "next": "475.21",
-        "growth": "3.5"
+        "current": "",
+        "next": "",
+        "growth": ""
       },
       "revenueEstimate": {
-        "current": "116.6",
-        "next": "122.6",
-        "growth": "5.1"
+        "current": "",
+        "next": "",
+        "growth": ""
       },
-      "nextEarningsDate": "2027-01-28"
+      "nextEarningsDate": ""
+    },
+    "BMRI": {
+      "selectedStock": "BMRI",
+      "analysts": {
+        "buy": "",
+        "hold": "",
+        "sell": ""
+      },
+      "targetPrice": {
+        "low": "",
+        "mean": "",
+        "high": ""
+      },
+      "epsEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "revenueEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "nextEarningsDate": ""
+    },
+    "TLKM": {
+      "selectedStock": "TLKM",
+      "analysts": {
+        "buy": "",
+        "hold": "",
+        "sell": ""
+      },
+      "targetPrice": {
+        "low": "",
+        "mean": "",
+        "high": ""
+      },
+      "epsEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "revenueEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "nextEarningsDate": ""
+    },
+    "ASII": {
+      "selectedStock": "ASII",
+      "analysts": {
+        "buy": "",
+        "hold": "",
+        "sell": ""
+      },
+      "targetPrice": {
+        "low": "",
+        "mean": "",
+        "high": ""
+      },
+      "epsEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "revenueEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "nextEarningsDate": ""
+    },
+    "ADRO": {
+      "selectedStock": "ADRO",
+      "analysts": {
+        "buy": "",
+        "hold": "",
+        "sell": ""
+      },
+      "targetPrice": {
+        "low": "",
+        "mean": "",
+        "high": ""
+      },
+      "epsEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "revenueEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "nextEarningsDate": ""
+    },
+    "ANTM": {
+      "selectedStock": "ANTM",
+      "analysts": {
+        "buy": "",
+        "hold": "",
+        "sell": ""
+      },
+      "targetPrice": {
+        "low": "",
+        "mean": "",
+        "high": ""
+      },
+      "epsEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "revenueEstimate": {
+        "current": "",
+        "next": "",
+        "growth": ""
+      },
+      "nextEarningsDate": ""
     }
   }
 }
