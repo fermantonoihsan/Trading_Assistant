@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 07:41:58",
+  "generated_at": "2027-01-01 07:52:16",
   "candidates": [
     {
       "code": "BBCA",
@@ -19,7 +19,7 @@
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 96.2,
+      "consensusScore": 94.2,
       "keystats": {
         "sector": "Financial Services",
         "marketCap": 743192618074112,
@@ -47,7 +47,7 @@
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 79.2,
+      "consensusScore": 76.1,
       "keystats": {
         "sector": "Financial Services",
         "marketCap": 461062826622976,
@@ -75,7 +75,7 @@
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 78.0,
+      "consensusScore": 76.0,
       "keystats": {
         "sector": "Financial Services",
         "marketCap": 377066654531584,
@@ -103,7 +103,7 @@
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 91.7,
+      "consensusScore": 93.8,
       "keystats": {
         "sector": "Communication Services",
         "marketCap": 213675210178560,
@@ -131,7 +131,7 @@
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 91.3,
+      "consensusScore": 93.5,
       "keystats": {
         "sector": "Industrials",
         "marketCap": 219273985261568,
@@ -159,7 +159,7 @@
         "bg": "#0f172a",
         "icon": "➡️"
       },
-      "consensusScore": 87.5,
+      "consensusScore": 88.5,
       "keystats": {
         "sector": "Energy",
         "marketCap": 65089113686016,
@@ -208,21 +208,21 @@
       "sd_minus1": "11.6",
       "median": "12.9",
       "sd_plus1": "14.6",
-      "max": "16.4"
+      "max": "16.3"
     },
     "pbvBand": {
       "min": "2.08",
       "sd_minus1": "2.43",
       "median": "2.7",
-      "sd_plus1": "3.07",
-      "max": "3.43"
+      "sd_plus1": "3.06",
+      "max": "3.42"
     }
   },
   "consensus": {
     "selectedStock": "BBCA",
     "analysts": {
-      "buy": "24",
-      "hold": "2",
+      "buy": "23",
+      "hold": "3",
       "sell": ""
     },
     "targetPrice": {
@@ -253,14 +253,14 @@
         "sd_minus1": "11.6",
         "median": "12.9",
         "sd_plus1": "14.6",
-        "max": "16.4"
+        "max": "16.3"
       },
       "pbvBand": {
         "min": "2.08",
         "sd_minus1": "2.43",
         "median": "2.7",
-        "sd_plus1": "3.07",
-        "max": "3.43"
+        "sd_plus1": "3.06",
+        "max": "3.42"
       }
     },
     "BBRI": {
@@ -317,7 +317,7 @@
       },
       "pbvBand": {
         "min": "1.43",
-        "sd_minus1": "1.82",
+        "sd_minus1": "1.81",
         "median": "2.13",
         "sd_plus1": "2.5",
         "max": "2.93"
@@ -357,9 +357,9 @@
       },
       "pbvBand": {
         "min": "8194.91",
-        "sd_minus1": "10671.52",
+        "sd_minus1": "10700.21",
         "median": "12437.85",
-        "sd_plus1": "13602.52",
+        "sd_plus1": "13601.75",
         "max": "14828.03"
       }
     },
@@ -388,8 +388,8 @@
     "BBCA": {
       "selectedStock": "BBCA",
       "analysts": {
-        "buy": "24",
-        "hold": "2",
+        "buy": "23",
+        "hold": "3",
         "sell": ""
       },
       "targetPrice": {
@@ -412,9 +412,9 @@
     "BBRI": {
       "selectedStock": "BBRI",
       "analysts": {
-        "buy": "15",
-        "hold": "8",
-        "sell": "1"
+        "buy": "14",
+        "hold": "7",
+        "sell": "2"
       },
       "targetPrice": {
         "low": "2250",
@@ -436,8 +436,8 @@
     "BMRI": {
       "selectedStock": "BMRI",
       "analysts": {
-        "buy": "17",
-        "hold": "5",
+        "buy": "16",
+        "hold": "6",
         "sell": "3"
       },
       "targetPrice": {
@@ -461,8 +461,8 @@
       "selectedStock": "TLKM",
       "analysts": {
         "buy": "21",
-        "hold": "2",
-        "sell": "1"
+        "hold": "3",
+        "sell": ""
       },
       "targetPrice": {
         "low": "2080",
@@ -484,8 +484,8 @@
     "ASII": {
       "selectedStock": "ASII",
       "analysts": {
-        "buy": "20",
-        "hold": "2",
+        "buy": "21",
+        "hold": "1",
         "sell": "1"
       },
       "targetPrice": {
@@ -508,14 +508,14 @@
     "ADRO": {
       "selectedStock": "ADRO",
       "analysts": {
-        "buy": "10",
+        "buy": "11",
         "hold": "1",
         "sell": "1"
       },
       "targetPrice": {
-        "low": "1532",
-        "mean": "3300",
-        "high": "4357"
+        "low": "1529",
+        "mean": "3293",
+        "high": "4347"
       },
       "epsEstimate": {
         "current": "0.03",

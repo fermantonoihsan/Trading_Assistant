@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 07:41:48",
+  "generated_at": "2027-01-01 07:52:04",
   "market": {
     "ihsg": {
       "price": "5151",
@@ -226,7 +226,7 @@
     ]
   },
   "extras": {
-    "usdIdr": 18460,
+    "usdIdr": 18418,
     "gold": null,
     "oil": null
   }
